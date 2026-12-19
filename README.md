@@ -1,8 +1,9 @@
 # Skylantern Vale — Dawn Courier
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--flight--game-ffd76a)](https://make.fun/c/best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/davidwara/skylantern-vale/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/davidwara/skylantern-vale/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![offline](https://img.shields.io/badge/plays-offline-blue)](#play)
 
 You are the valley's dawn courier. Before the sun clears the ridge, the
 lantern-lit mail plane **MV-3 "Mothlight"** carries first light from village
